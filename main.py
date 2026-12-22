@@ -1,11 +1,9 @@
 import sqlite3
 import numpy as np
 from html.parser import HTMLParser
+from pathlib import Path
 
-
-DB_PATH = r"quran_content.db"
-
-
+DB_PATH = Path(__file__).resolve().parent / "quran_content.db"
 
 rng = np.random.Generator(np.random.PCG64DXSM())
 
